@@ -11,7 +11,7 @@
 
 ## `> about`
 
-I love software engineering, and I want the things I build to have a real impact on the developer community. That's why I contribute to open source.
+I like writing code other people actually run, which is why I spend my free time on open source.
 I'm a final-year CS student at Banha University. I build backend APIs in **ASP.NET Core** with clean architecture, tests and CI.
 I like understanding how tools work under the hood, so I rebuild them from scratch: a Git clone, a Unix shell, and next a Redis-compatible server.
 
