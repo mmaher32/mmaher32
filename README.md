@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Muhammed Maher 👋</h1>
 
 <p align="center">
-  <b>Software Engineer · Backend (.NET) · Systems programming · Open source</b>
+  <b>Software Engineer · Backend · Systems programming · Open source</b>
 </p>
 
 <p align="center">
