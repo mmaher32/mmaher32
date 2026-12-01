@@ -62,10 +62,9 @@ I like understanding how tools work under the hood, so I rebuild them from scrat
   <img src="https://skillicons.dev/icons?i=git,githubactions,linux&theme=dark" alt="Tools" />
 </p>
 
-## `> competitive`
+## `> problem solving`
 
 - 🎈 Competed twice in **ECPC** (Egyptian Collegiate Programming Contest)
-- ⚔️ C++ on Codeforces
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/mmaher32/mmaher32/output/snake.svg" alt="Contribution snake">
