@@ -12,7 +12,7 @@
 ## `> about`
 
 I like writing code other people actually run, which is why I spend my free time on open source.
-I'm a final-year CS student at Banha University. I build backend APIs in **ASP.NET Core** with clean architecture, tests and CI.
+I study computer science at Banha University. I build backend APIs in **ASP.NET Core** with clean architecture, tests and CI.
 I like understanding how tools work under the hood, so I rebuild them from scratch: a Git clone, a Unix shell, and next a Redis-compatible server.
 
 ## `> projects`
